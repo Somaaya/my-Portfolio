@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ملف أعمالي</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+<!-- <header class="mobile-header">
+  <div class="mobile-profile">
+    <img src="image.png" alt="صورتي" class="mobile-img">
+    <span class="mobile-name">سٌميه المطيري</span>
+    <button id="menuToggle">☰</button>
+    <button onclick="toggleDarkMode()">🌙</button>
+    <button onclick="toggleLanguage()">🌐</button>
+  </div>
+  <nav id="sidebar">
+    <ul>
+      <li><a href="#about" id="nav-about">نبذة عني</a></li>
+      <li><a href="#cv" id="nav-cv">السيرة الذاتية</a></li>
+      <li><a href="#skills" id="nav-skills">المهارات</a></li>
+      <li><a href="#frontend-projects" id="nav-frontend" class="front-end-link">مشاريع Front-End</a></li>
+      <li><a href="#projects" id="nav-projects">مشاريع UI</a></li>
+      <li><a href="#contact" id="nav-contact">تواصل</a></li>
+    </ul>
+  </nav>
+</header> -->
+  <div class="container">
+    <!-- الشريط الجانبي -->
+ <nav id="sidebar" class="sidebar">
+      <button onclick="toggleDarkMode()">🌙 </button>
+      <button onclick="toggleLanguage()"> 🌐 </button>
+      <img src="image.png" alt="صورتي الشخصية" class="profile-img" />
+       
+      <ul>
+        <h2 id="name">سٌميه المطيري</h2>
+        <li><a href="#about" id="nav-about">نبذة عني</a></li>
+      <li><a href="#cv" id="nav-cv">السيرة الذاتية</a></li>
+      <!-- <li><a href="#skills" id="nav-skills">المهارات</a></li> -->
+      <li><a href="#frontend-projects" id="nav-frontend" class="front-end-link">مشاريع Front-End</a></li>
+      <li><a href="#projects" id="nav-projects">مشاريع UI</a></li>
+      <li><a href="#contact" id="nav-contact">تواصل</a></li>
+      </ul>
+      
+    </nav>
+   
+
+    <!-- المحتوى -->
+    <main class="content" id="content">
+      <div class="square">
+        <span></span>
+        <span></span>
+        <span></span>
+
+      <div class="intro">
+        <h1 id="intro-title">مرحبًا بك في ملف أعمالي</h1>
+        <p id="intro-text">  مطورة واجهات أمامية مهتمة بتطوير الويب وتصميم واجهات المستخدم.</p>
+      </div>
+    </div>
+
+      <section id="about" class="section ">
+        <h2 id="about-title">نبذة عني</h2>
+        <p id="about-text">خريجة  بكالوريوس في علوم الحاسب الآلي من جامعة طيبة، مطورة ويب (Front-End) وأسعى لبناء مواقع جميلة وسهلة الاستخدام، ومهتمة أيضًا بتصميم واجهات المستخدم أسعى لتطوير مهاراتي وقدراتي باستمرار في هذا المجال.</p>
+      </section>
+
+      <section id="cv" class="section ">
+        <h2 id="cv-title">السيرة الذاتية</h2>
+        <p id="cv-text">بكالوريوس علوم حاسب، خبرة في HTML, CSS, JavaScript، لدي أساسيات في UI/UX.</p>
+        <a href="Resume.pdf" download class="btn" id="download-cv">  📄 تحميل السيرة الذاتية</a>
+      </section>
+
+      <!-- <section id="skills" class="section ">
+        <h3 id="personal-skills-title">المهارات الشخصية</h3>
+        <div class="skills-cards" id="personal-skills">
+        <div class="card">العمل الجماعي</div>
+        <div class="card">حل المشكلات</div>
+        <div class="card">إدارة الوقت</div>
+        <div class="card">المرونة والقدرة على التكيف</div>
+        <div class="card">التواصل</div>
+        <div class="card">التعاون</div>
+      </div>
+  
+        <h3 id="technical-skills-title" style="margin-top: 60px;">المهارات التقنية</h3>
+        <div class="skills-cards">
+        <div class="card">HTML</div>
+          <div class="card">CSS</div>
+          <div class="card">JavaScript</div>
+          <div class="card">SQL</div>
+          <div class="card">UI design</div>
+          <div class="card">Programming Languages </div>
+        </div>
+      </section> -->
+
+      <section id="frontend-projects" class="section">
+        <div class="skill-cards">
+          <a href="https://somaaya.github.io/Nature/" >Nature</a>
+          <p id="project1-text">يناقش موقعي بطريقة مبسطة مفاهيم مختلفة تتعلق بالطبيعة مثل أنواع الطبيعة والموارد الطبيعية والعوامل الطبيعية والحياة البرية والنباتات وعناصر الطبيعة مثل الماء، والنار، والتربة، والمعادن.</p>
+        </div>
+        <div class="skill-cards">
+          <a href="https://somaaya.github.io/project2/" id="title2">مشاريع سعوديه مفتوحة المصدر</a>
+          <p id="project2-text">مشاركه بسيطه مني في تصميم (Front-End) للموقع</p>
+        </div>
+        <div class="skill-cards">
+          <a href="https://somaaya.github.io/project3/" id="title3">مَـسير</a>
+          <p id="project3-text">مشاركة في هاكثون خدمه ضيوف الرحمن في بناء موقع يوضح الفكره البسيطه</p>
+        </div>
+      </section>
+      <section id="projects"  class="section "  class="figma-frames">
+        <iframe width="650" height="450" src="https://www.figma.com/embed?embed_host=share&url=https://www.figma.com/design/CrvZo5HpvSW8Tdt60HKdN4" allowfullscreen></iframe>
+        <iframe width="650" height="450" src="https://www.figma.com/embed?embed_host=share&url=https://www.figma.com/design/lKEnAuYMcrRMrjYyAXvcnK/Music" allowfullscreen></iframe>
+        <iframe width="650" height="450" src="https://www.figma.com/embed?embed_host=share&url=https://www.figma.com/design/dy3TODPaPTzXLiWlu5zhVI/Habits-Tracker?node-id=6-7&t=ImmfKZ8MQDvc8j9m-1" allowfullscreen></iframe>
+        <iframe width="650" height="450" src="https://www.figma.com/embed?embed_host=share&url=https://www.figma.com/design/bgfcBMK56ZU9CHnDJpFfCw/ART" allowfullscreen></iframe>
+        <iframe width="650" height="450" src="https://www.figma.com/embed?embed_host=share&url=https://www.figma.com/design/TfRwRUXmOVpky934rmHsbk/Fitness" allowfullscreen></iframe>
+      </section>
+  
+      <section id="contact"  class="section ">
+        <h2 id="contact-title">تواصل معي</h2>
+        <div class="social-icons">
+          <a href="https://www.linkedin.com/in/somaya-almutairi" target="_blank"><i class="fab fa-linkedin"></i></a>
+          <a href="https://x.com/som22aya?s=21&t=YOCMPF2hytPHgdXisljRIQ" target="_blank"><i class="fab fa-twitter"></i></a>
+          <a href="https://github.com/Somaaya" target="_blank"><i class="fab fa-github"></i></a>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js">  </script>
+</body>
+</html>
